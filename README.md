@@ -25,12 +25,16 @@ Additional maintainer credits include Roundup, WsgiDAV, django-helpdesk, Askbot,
 
 ## Contact
 
-- LinkedIn: https://www.linkedin.com/in/nuryudi-breakdown-a7a22a452/
-- Instagram: https://www.instagram.com/nuryudiwebdev
-- X: https://x.com/KardusZeus
-- Discord: https://discord.com/users/1273514676822478972
-- Telegram: https://t.me/@KALENGBISICKUIT
+| Platform | Link |
+|---|---|
+| LinkedIn | [nuryudi-breakdown](https://www.linkedin.com/in/nuryudi-breakdown-a7a22a452/) |
+| Instagram | [@nuryudiwebdev](https://www.instagram.com/nuryudiwebdev) |
+| X | [@KardusZeus](https://x.com/KardusZeus) |
+| Discord | [bakayaroww](https://discord.com/users/1273514676822478972) |
+| Telegram | [@KALENGBISICKUIT](https://t.me/@KALENGBISICKUIT) |
+| GitHub | [@bakayaroww](https://github.com/bakayaroww) |
 
+```
 My social media accounts
 X ; https://x.com/KardusZeus
 Discord ; https://discord.com/users/1273514676822478972
@@ -44,3 +48,4 @@ SOL : 6hZsE9XRhZ9RamFPZkZvFwTDZ96ZYAMRu2ZJLSu3evMX
 TRX : TP4o2MP5HjviCvdSZj9SugdDutPcnQAorQ
 XLM : GAC2ZLW36SFLVKYAYQWYOJSBIVCF336TZ7FXZGO76CWZCFBHAKYB52QI
 ETH : 0x29C9c3c066d278CA7F7BD0C026F479D1a3E11152
+```

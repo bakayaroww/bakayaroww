@@ -33,3 +33,14 @@ Additional maintainer credits include Roundup, WsgiDAV, django-helpdesk, Askbot,
 | Discord | [bakayaroww](https://discord.com/users/1273514676822478972) |
 | Telegram | [@KALENGBISICKUIT](https://t.me/@KALENGBISICKUIT) |
 | GitHub | [@bakayaroww](https://github.com/bakayaroww) |
+
+
+## Buy me a coffee
+
+```
+BTC : bc1qyvm9etlsrgmakhq2sem84qcdr2f7t5dfcmptky
+SOL : 6hZsE9XRhZ9RamFPZkZvFwTDZ96ZYAMRu2ZJLSu3evMX
+TRX : TP4o2MP5HjviCvdSZj9SugdDutPcnQAorQ
+XLM : GAC2ZLW36SFLVKYAYQWYOJSBIVCF336TZ7FXZGO76CWZCFBHAKYB52QI
+ETH : 0x29C9c3c066d278CA7F7BD0C026F479D1a3E11152
+```

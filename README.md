@@ -2,7 +2,7 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
-I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **17 maintainer-accepted reporter credits** plus a merged fix pull request. All credits below are reporter credit only, not paid bounties.
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **18 maintainer-accepted reporter credits** plus a merged fix pull request. All credits below are reporter credit only, not paid bounties.
 
 ## Selected public evidence
 
@@ -12,6 +12,7 @@ I find and responsibly disclose real security issues, verify them with runtime p
 - [Xibo](https://github.com/xibosignage/xibo-cms/security/advisories/GHSA-5vrf-3vg3-6rpv) — reporter credit accepted
 - [Budgero](https://github.com/tombadilo-bombadilo/budgero/security/advisories/GHSA-wwrq-v3mr-74g2) — published advisory, reporter credit accepted
 - [SickGear](https://github.com/SickGear/SickGear/security/advisories/GHSA-vxpx-73q8-9c5p) — published advisory, reporter credit accepted
+- VisiData — reporter credit accepted
 - [Question2Answer](https://github.com/q2a/question2answer/pull/1020) — security fix pull request merged by the maintainer
 
 Additional maintainer credits include Roundup, WsgiDAV, django-helpdesk, Askbot, uMap, and Syncplay. Some accepted reports remain private until maintainers publish their fixes, so they are not listed with details here.

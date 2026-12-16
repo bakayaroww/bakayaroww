@@ -17,6 +17,16 @@ I find and responsibly disclose real security issues, verify them with runtime p
 
 Additional maintainer credits include Roundup, WsgiDAV, django-helpdesk, Askbot, uMap, Syncplay, Puppetboard, MrDoc, Commentics, and json-web-token. Some accepted reports remain private until maintainers publish their fixes, so they are not listed with details here.
 
+## Buy me a coffee
+```
+BTC : bc1qyvm9etlsrgmakhq2sem84qcdr2f7t5dfcmptky
+SOL : 6hZsE9XRhZ9RamFPZkZvFwTDZ96ZYAMRu2ZJLSu3evMX
+TRX : TP4o2MP5HjviCvdSZj9SugdDutPcnQAorQ
+XLM : GAC2ZLW36SFLVKYAYQWYOJSBIVCF336TZ7FXZGO76CWZCFBHAKYB52QI
+ETH : 0x29C9c3c066d278CA7F7BD0C026F479D1a3E11152
+```
+
+
 ## Services
 
 - Website and web application security audits
@@ -36,12 +46,3 @@ Additional maintainer credits include Roundup, WsgiDAV, django-helpdesk, Askbot,
 | GitHub | [@bakayaroww](https://github.com/bakayaroww) |
 
 
-## Buy me a coffee
-
-```
-BTC : bc1qyvm9etlsrgmakhq2sem84qcdr2f7t5dfcmptky
-SOL : 6hZsE9XRhZ9RamFPZkZvFwTDZ96ZYAMRu2ZJLSu3evMX
-TRX : TP4o2MP5HjviCvdSZj9SugdDutPcnQAorQ
-XLM : GAC2ZLW36SFLVKYAYQWYOJSBIVCF336TZ7FXZGO76CWZCFBHAKYB52QI
-ETH : 0x29C9c3c066d278CA7F7BD0C026F479D1a3E11152
-```

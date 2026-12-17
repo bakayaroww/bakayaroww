@@ -13,7 +13,7 @@ I find and responsibly disclose real security issues, verify them with runtime p
 - [Budgero](https://github.com/tombadilo-bombadilo/budgero/security/advisories/GHSA-wwrq-v3mr-74g2) — published advisory, reporter credit accepted
 - [SickGear](https://github.com/SickGear/SickGear/security/advisories/GHSA-vxpx-73q8-9c5p) — published advisory, reporter credit accepted
 - VisiData — reporter credit accepted
-- wheezy.template — maintainer Andriy Kornatskyy confirmed the bug; fix released; named reporter credit in the fix commit ($0)
+- wheezy.template — maintainer Andriy Kornatskyy confirmed the bug; fix released; named reporter credit in the fix commit
 - [Question2Answer](https://github.com/q2a/question2answer/pull/1020) — security fix pull request merged by the maintainer
 
 Additional maintainer credits include Roundup, WsgiDAV, django-helpdesk, Askbot, uMap, Syncplay, Puppetboard, MrDoc, Commentics, and json-web-token. Some accepted reports remain private until maintainers publish their fixes, so they are not listed with details here.

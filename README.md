@@ -2,7 +2,7 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
-I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **22 maintainer-accepted reporter credits** plus a merged fix pull request. All credits below are reporter credit only, not paid bounties.
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **23 maintainer-accepted reporter credits** plus a merged fix pull request. All credits below are reporter credit only, not paid bounties.
 
 ## Selected public evidence
 
@@ -13,6 +13,7 @@ I find and responsibly disclose real security issues, verify them with runtime p
 - [Budgero](https://github.com/tombadilo-bombadilo/budgero/security/advisories/GHSA-wwrq-v3mr-74g2) — published advisory, reporter credit accepted
 - [SickGear](https://github.com/SickGear/SickGear/security/advisories/GHSA-vxpx-73q8-9c5p) — published advisory, reporter credit accepted
 - VisiData — reporter credit accepted
+- wheezy.template — maintainer Andriy Kornatskyy confirmed the bug; fix released; named reporter credit in the fix commit ($0)
 - [Question2Answer](https://github.com/q2a/question2answer/pull/1020) — security fix pull request merged by the maintainer
 
 Additional maintainer credits include Roundup, WsgiDAV, django-helpdesk, Askbot, uMap, Syncplay, Puppetboard, MrDoc, Commentics, and json-web-token. Some accepted reports remain private until maintainers publish their fixes, so they are not listed with details here.
@@ -25,7 +26,6 @@ TRX : TP4o2MP5HjviCvdSZj9SugdDutPcnQAorQ
 XLM : GAC2ZLW36SFLVKYAYQWYOJSBIVCF336TZ7FXZGO76CWZCFBHAKYB52QI
 ETH : 0x29C9c3c066d278CA7F7BD0C026F479D1a3E11152
 ```
-
 
 ## Services
 
@@ -44,5 +44,3 @@ ETH : 0x29C9c3c066d278CA7F7BD0C026F479D1a3E11152
 | Discord | [bakayaroww](https://discord.com/users/1273514676822478972) |
 | Telegram | [@KALENGBISICKUIT](https://t.me/@KALENGBISICKUIT) |
 | GitHub | [@bakayaroww](https://github.com/bakayaroww) |
-
-

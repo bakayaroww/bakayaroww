@@ -2,7 +2,7 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
-I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **26 maintainer-accepted reporter credits** plus a merged fix pull request. All credits below are reporter credit only, not paid bounties.
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **27 maintainer-accepted reporter credits** plus a merged fix pull request. All credits below are reporter credit only, not paid bounties.
 
 ## Selected public evidence
 
@@ -17,6 +17,7 @@ I find and responsibly disclose real security issues, verify them with runtime p
 - [fastapi-ldap](https://github.com/Turall/fastapi-ldap/security/advisories/GHSA-2cfv-9vm9-hh9h) — GHSA-2cfv-9vm9-hh9h Published (High 7.4); named reporter credit for bakayaroww ($0)
 - [INDI Web Manager](https://github.com/knro/indiwebmanager/commit/e1d660072176e3dca8fc982d64f5387cac06651f) — maintainer confirmed command injection; fix in master for release 1.3.1; named reporter credit ($0)
 - SilverBullet — maintainer confirmed dotfile disclosure; fixed on main with CHANGELOG credit ($0)
+- geobim — maintainer confirmed SSRF; fix ready to deploy with changelog credit ($0)
 - [Question2Answer](https://github.com/q2a/question2answer/pull/1020) — security fix pull request merged by the maintainer
 
 Additional maintainer credits include Roundup, WsgiDAV, django-helpdesk, Askbot, uMap, Syncplay, Puppetboard, MrDoc, Commentics, and json-web-token. Some accepted reports remain private until maintainers publish their fixes, so they are not listed with details here.

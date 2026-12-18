@@ -14,11 +14,11 @@ I find and responsibly disclose real security issues, verify them with runtime p
 - [SickGear](https://github.com/SickGear/SickGear/security/advisories/GHSA-vxpx-73q8-9c5p) — published advisory, reporter credit accepted
 - [VisiData](https://github.com/saulpw/visidata) — reporter credit accepted
 - [wheezy.template](https://github.com/akornatskyy/wheezy.template/commit/bf7812a7fe23ef73cab9166a0d0f8a21995a480b) — maintainer Andriy Kornatskyy confirmed the bug; fix released; named reporter credit in the fix commit
-- [fastapi-ldap](https://github.com/Turall/fastapi-ldap/security/advisories/GHSA-2cfv-9vm9-hh9h) — GHSA-2cfv-9vm9-hh9h Published (High 7.4); named reporter credit for bakayaroww ($0)
-- [INDI Web Manager](https://github.com/knro/indiwebmanager/commit/e1d660072176e3dca8fc982d64f5387cac06651f) — maintainer confirmed command injection; fix in master for release 1.3.1; named reporter credit ($0)
-- [SilverBullet](https://github.com/silverbulletmd/silverbullet/blob/2727daa5428dc36282cd17eecfaf3811e4ee55de/docs/CHANGELOG.md?plain=1#L25) — maintainer confirmed dotfile disclosure; fixed on main with CHANGELOG credit ($0)
-- [geobim](https://github.com/geobim-app/geobim) — maintainer confirmed SSRF; fix ready to deploy with changelog credit ($0)
-- [django-google-sso](https://github.com/megalus/django-google-sso/security/advisories/GHSA-wwfh-9xgw-gpf4) — published advisory, reporter credit accepted ($0)
+- [fastapi-ldap](https://github.com/Turall/fastapi-ldap/security/advisories/GHSA-2cfv-9vm9-hh9h) — GHSA-2cfv-9vm9-hh9h Published (High 7.4); named reporter credit for bakayaroww 
+- [INDI Web Manager](https://github.com/knro/indiwebmanager/commit/e1d660072176e3dca8fc982d64f5387cac06651f) — maintainer confirmed command injection; fix in master for release 1.3.1; named reporter credit
+- [SilverBullet](https://github.com/silverbulletmd/silverbullet/blob/2727daa5428dc36282cd17eecfaf3811e4ee55de/docs/CHANGELOG.md?plain=1#L25) — maintainer confirmed dotfile disclosure; fixed on main with CHANGELOG credit 
+- [geobim](https://github.com/geobim-app/geobim) — maintainer confirmed SSRF; fix ready to deploy with changelog credit 
+- [django-google-sso](https://github.com/megalus/django-google-sso/security/advisories/GHSA-wwfh-9xgw-gpf4) — published advisory, reporter credit accepted 
 - [Question2Answer](https://github.com/q2a/question2answer/pull/1020) — security fix pull request merged by the maintainer
 
 Additional maintainer credits include [Roundup](https://github.com/roundup-tracker/roundup), [WsgiDAV](https://github.com/mar10/wsgidav), [django-helpdesk](https://github.com/django-helpdesk/django-helpdesk), [Askbot](https://github.com/ASKBOT/askbot-devel), [uMap](https://github.com/umap-project/umap), [Syncplay](https://github.com/Syncplay/syncplay), [Puppetboard](https://github.com/voxpupuli/puppetboard), [MrDoc](https://github.com/zmister2016/MrDoc), [Commentics](https://github.com/sphsoftware/commentics), and [json-web-token](https://github.com/joaquimserafim/json-web-token). Some accepted reports remain private until maintainers publish their fixes, so they are not listed with details here.

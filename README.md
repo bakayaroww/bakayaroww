@@ -2,7 +2,7 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
-I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **27 maintainer-accepted reporter credits** plus a merged fix pull request. All credits below are reporter credit only, not paid bounties.
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **28 maintainer-accepted reporter credits** plus a merged fix pull request. All credits below are reporter credit only, not paid bounties.
 
 ## Selected public evidence
 
@@ -18,6 +18,7 @@ I find and responsibly disclose real security issues, verify them with runtime p
 - [INDI Web Manager](https://github.com/knro/indiwebmanager/commit/e1d660072176e3dca8fc982d64f5387cac06651f) — maintainer confirmed command injection; fix in master for release 1.3.1; named reporter credit ($0)
 - [SilverBullet](https://github.com/silverbulletmd/silverbullet/blob/2727daa5428dc36282cd17eecfaf3811e4ee55de/docs/CHANGELOG.md?plain=1#L25) — maintainer confirmed dotfile disclosure; fixed on main with CHANGELOG credit ($0)
 - [geobim](https://github.com/geobim-app/geobim) — maintainer confirmed SSRF; fix ready to deploy with changelog credit ($0)
+- [django-google-sso](https://github.com/megalus/django-google-sso/security/advisories/GHSA-wwfh-9xgw-gpf4) — published advisory, reporter credit accepted ($0)
 - [Question2Answer](https://github.com/q2a/question2answer/pull/1020) — security fix pull request merged by the maintainer
 
 Additional maintainer credits include [Roundup](https://github.com/roundup-tracker/roundup), [WsgiDAV](https://github.com/mar10/wsgidav), [django-helpdesk](https://github.com/django-helpdesk/django-helpdesk), [Askbot](https://github.com/ASKBOT/askbot-devel), [uMap](https://github.com/umap-project/umap), [Syncplay](https://github.com/Syncplay/syncplay), [Puppetboard](https://github.com/voxpupuli/puppetboard), [MrDoc](https://github.com/zmister2016/MrDoc), [Commentics](https://github.com/sphsoftware/commentics), and [json-web-token](https://github.com/joaquimserafim/json-web-token). Some accepted reports remain private until maintainers publish their fixes, so they are not listed with details here.

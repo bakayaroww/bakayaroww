@@ -2,7 +2,7 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
-I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **28 maintainer-accepted reporter credits** plus a merged fix pull request. All credits below are reporter credit only, not paid bounties.
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **31 maintainer-accepted reporter credits** plus a merged fix pull request. All credits below are reporter credit only, not paid bounties.
 
 ## Selected public evidence
 
@@ -21,7 +21,7 @@ I find and responsibly disclose real security issues, verify them with runtime p
 - [django-google-sso](https://github.com/megalus/django-google-sso/security/advisories/GHSA-wwfh-9xgw-gpf4) — published advisory, reporter credit accepted 
 - [Question2Answer](https://github.com/q2a/question2answer/pull/1020) — security fix pull request merged by the maintainer
 
-Additional maintainer credits include [Roundup](https://github.com/roundup-tracker/roundup), [WsgiDAV](https://github.com/mar10/wsgidav), [django-helpdesk](https://github.com/django-helpdesk/django-helpdesk), [Askbot](https://github.com/ASKBOT/askbot-devel), [uMap](https://github.com/umap-project/umap), [Syncplay](https://github.com/Syncplay/syncplay), [Puppetboard](https://github.com/voxpupuli/puppetboard), [MrDoc](https://github.com/zmister2016/MrDoc), [Commentics](https://github.com/sphsoftware/commentics), and [json-web-token](https://github.com/joaquimserafim/json-web-token). Some accepted reports remain private until maintainers publish their fixes, so they are not listed with details here.
+Additional maintainer credits include [Roundup](https://github.com/roundup-tracker/roundup), [WsgiDAV](https://github.com/mar10/wsgidav), [django-helpdesk](https://github.com/django-helpdesk/django-helpdesk), [Askbot](https://github.com/ASKBOT/askbot-devel), [uMap](https://github.com/umap-project/umap), [Syncplay](https://github.com/Syncplay/syncplay), [Puppetboard](https://github.com/voxpupuli/puppetboard), [MrDoc](https://github.com/zmister2016/MrDoc), [Commentics](https://github.com/sphsoftware/commentics), [json-web-token](https://github.com/joaquimserafim/json-web-token), [atpl](https://github.com/soywiz-archive/atpl.js/releases/tag/0.9.4), [django-tokenauth](https://github.com/skorokithakis/django-tokenauth/security/advisories/GHSA-ff6v-4f4x-f845), and [Wrapperr](https://github.com/aunefyren/wrapperr/security/advisories/GHSA-67hh-4vgc-wxx5). Some accepted reports remain private until maintainers publish their fixes, so they are not listed with details here.
 
 ## Buy me a coffee
 ```

@@ -48,4 +48,5 @@ ETH : 0x29C9c3c066d278CA7F7BD0C026F479D1a3E11152
 | X | [@KardusZeus](https://x.com/KardusZeus) |
 | Discord | [bakayaroww](https://discord.com/users/1273514676822478972) |
 | Telegram | [@KALENGBISICKUIT](https://t.me/@KALENGBISICKUIT) |
-| GitHub | [@bakayaroww](https://github.com/bakayaroww) |
+| GitHub 2 | [@mamba666uyee
+](https://github.com/mamba666uyee) |

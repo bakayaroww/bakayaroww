@@ -2,11 +2,11 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
-I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **42 maintainer-accepted reporter credits** plus a merged fix pull request. All credits below are reporter credit only, not paid bounties.
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **46 maintainer-accepted reporter credits** plus a merged fix pull request. All credits below are reporter credit only, not paid bounties.
 
 ## Selected public evidence
 
-**42 maintainer-accepted reporter credits** plus a merged fix pull request on [Question2Answer](https://github.com/q2a/question2answer/pull/1020). All reporter credit only, not paid bounties.
+**46 maintainer-accepted reporter credits** plus a merged fix pull request on [Question2Answer](https://github.com/q2a/question2answer/pull/1020). All reporter credit only, not paid bounties.
 
 | Credit | Credit | Credit | Credit |
 |---|---|---|---|
@@ -20,7 +20,8 @@ I find and responsibly disclose real security issues, verify them with runtime p
 | [uMap](https://github.com/umap-project/umap) | [Syncplay](https://github.com/Syncplay/syncplay) | [Puppetboard](https://github.com/voxpupuli/puppetboard) | [MrDoc](https://github.com/zmister2016/MrDoc) |
 | [Commentics](https://github.com/sphsoftware/commentics) | [json-web-token](https://github.com/joaquimserafim/json-web-token) | [atpl](https://github.com/soywiz-archive/atpl.js/releases/tag/0.9.4) | [django-tokenauth](https://github.com/skorokithakis/django-tokenauth/security/advisories/GHSA-ff6v-4f4x-f845) |
 | [Wrapperr](https://github.com/aunefyren/wrapperr/security/advisories/GHSA-67hh-4vgc-wxx5) | [Spegel](https://github.com/spegel-org/spegel) | [Razzia](https://github.com/Ralex91/Razzia/security/advisories/GHSA-xg2x-33gc-g82r) | [Cronicle](https://github.com/jhuckaby/Cronicle/security/advisories/GHSA-6h58-7cf8-4qwj) |
-| [django-wiki](https://github.com/django-wiki/django-wiki/security/advisories/GHSA-gcj6-mf3q-xhmc) | [CloudFlare-ImgBed](https://github.com/MarSeventh/CloudFlare-ImgBed/security/advisories/GHSA-p4gx-fxx4-8p3r) |
+| [django-wiki](https://github.com/django-wiki/django-wiki/security/advisories/GHSA-gcj6-mf3q-xhmc) | [CloudFlare-ImgBed](https://github.com/MarSeventh/CloudFlare-ImgBed/security/advisories/GHSA-p4gx-fxx4-8p3r) | [wikitexthtml](https://github.com/TrueBrain/wikitexthtml/security/advisories/GHSA-x36q-h245-gcm4) | [WGDashboard](https://github.com/WGDashboard/WGDashboard/security/advisories/GHSA-7jwf-h7h3-r2mw) |
+| [WGDashboard](https://github.com/WGDashboard/WGDashboard/security/advisories/GHSA-6r42-rh28-558x) | [rusty_paseto](https://github.com/rrrodzilla/rusty_paseto/security/advisories/GHSA-5gv2-42f9-wxj6) |
 
 ## Buy me a coffee
 ```

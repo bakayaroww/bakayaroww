@@ -23,8 +23,8 @@ I find and responsibly disclose real security issues, verify them with runtime p
 | [django-wiki](https://github.com/django-wiki/django-wiki/security/advisories/GHSA-gcj6-mf3q-xhmc) | [CloudFlare-ImgBed](https://github.com/MarSeventh/CloudFlare-ImgBed/security/advisories/GHSA-p4gx-fxx4-8p3r) | [wikitexthtml](https://github.com/TrueBrain/wikitexthtml/security/advisories/GHSA-x36q-h245-gcm4) | [WGDashboard](https://github.com/WGDashboard/WGDashboard/security/advisories/GHSA-7jwf-h7h3-r2mw) |
 | [WGDashboard](https://github.com/WGDashboard/WGDashboard/security/advisories/GHSA-6r42-rh28-558x) | [rusty_paseto](https://github.com/rrrodzilla/rusty_paseto/security/advisories/GHSA-5gv2-42f9-wxj6) | [netron](https://github.com/lutzroeder/netron/security/advisories/GHSA-26g9-h968-mcx7) | [yiisoft/cache-file](https://github.com/yiisoft/cache-file) |
 | [OwaspHeaders.Core](https://github.com/GaProgMan/OwaspHeaders.Core/security/advisories/GHSA-627x-g782-38qh) | [php-openid-client](https://github.com/facile-it/php-openid-client/security/advisories/GHSA-h9rg-v986-c574) | [Directus](https://github.com/directus/directus/security/advisories/GHSA-ccx8-rw59-qpqj) | |
-| Plato | jwt_sessions | buggregator/server | django-fsm-2 | 
-| Flask-Restless-NG |  |  |  
+| [Plato](https://github.com/advisories/GHSA-5w29-xmp4-r4jj) | jwt_sessions | [buggregator/server](https://github.com/advisories/GHSA-jv5x-3m8r-p84p) | django-fsm-2 | 
+| [Flask-Restless-NG](https://github.com/advisories/GHSA-m4f3-qcpq-p255) |  |  |  
 
 ## Services
 

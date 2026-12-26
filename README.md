@@ -2,11 +2,11 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
-I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **56 maintainer-accepted reporter credits** plus a merged fix pull request. All credits below are reporter credit only, not paid bounties.
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **59 maintainer-accepted reporter credits** plus a merged fix pull request. All credits below are reporter credit only, not paid bounties.
 
 ## Selected public evidence
 
-**56 maintainer-accepted reporter credits** plus a merged fix pull request on [Question2Answer](https://github.com/q2a/question2answer/pull/1020). All reporter credit only, not paid bounties.
+**59 maintainer-accepted reporter credits** plus a merged fix pull request on [Question2Answer](https://github.com/q2a/question2answer/pull/1020). All reporter credit only, not paid bounties.
 
 | Credit | Credit | Credit | Credit |
 |---|---|---|---|
@@ -24,7 +24,7 @@ I find and responsibly disclose real security issues, verify them with runtime p
 | [WGDashboard](https://github.com/WGDashboard/WGDashboard/security/advisories/GHSA-6r42-rh28-558x) | [rusty_paseto](https://github.com/rrrodzilla/rusty_paseto/security/advisories/GHSA-5gv2-42f9-wxj6) | [netron](https://github.com/lutzroeder/netron/security/advisories/GHSA-26g9-h968-mcx7) | [yiisoft/cache-file](https://github.com/yiisoft/cache-file) |
 | [OwaspHeaders.Core](https://github.com/GaProgMan/OwaspHeaders.Core/security/advisories/GHSA-627x-g782-38qh) | [php-openid-client](https://github.com/facile-it/php-openid-client/security/advisories/GHSA-h9rg-v986-c574) | [Directus](https://github.com/directus/directus/security/advisories/GHSA-ccx8-rw59-qpqj) | |
 | [Plato](https://github.com/advisories/GHSA-5w29-xmp4-r4jj) | jwt_sessions | [buggregator/server](https://github.com/advisories/GHSA-jv5x-3m8r-p84p) | django-fsm-2 | 
-| [Flask-Restless-NG](https://github.com/advisories/GHSA-m4f3-qcpq-p255) |  |  |  
+| [Flask-Restless-NG](https://github.com/advisories/GHSA-m4f3-qcpq-p255) | [HitKeep](https://github.com/advisories/GHSA-4wvq-73cv-rfm8) | [express-ipfilter](https://github.com/advisories/GHSA-3x3w-x447-6r7w) | moin |
 
 ## Services
 

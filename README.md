@@ -43,7 +43,7 @@ My social media accounts
 | Discord | [1273514676822478972](https://discord.com/users/1273514676822478972) |
 | GitHub 1 | [bakayaroww](https://github.com/bakayaroww) |
 | GitHub 2 | [mamba666uyee](https://github.com/mamba666uyee) |
-| Telegram | [@KALENGBISICKUIT](https://t.me/@KALENGBISICKUIT) |
+| Telegram | [@Babybuzzh](https://t.me/@Babybuzzh) |
 | LinkedIn | [nuryudi-breakdown](https://www.linkedin.com/in/nuryudi-breakdown-a7a22a452/) |
 | Instagram | [@nuryudiwebdev](https://www.instagram.com/nuryudiwebdev) |
 | Sponsors | [mamba666uyee](https://github.com/sponsors/mamba666uyee) |

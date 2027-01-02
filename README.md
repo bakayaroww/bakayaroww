@@ -2,7 +2,7 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
-I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **59 maintainer-accepted reporter credits** plus a merged fix pull request. All credits below are reporter credit only, not paid bounties.
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **59 maintainer-accepted reporter credits** plus a merged fix pull request. All credits below are reporter credit only ($0), not paid bounties. Profile updated 2 January 2027.
 
 ## Selected public evidence
 
